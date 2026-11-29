@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "553052880194-3jbhb4dk5g7k8i5dsjuk76tc0qisle6v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "vn.unishare",
+            "certificate_hash": "af44834702bc224b3097245bace25008bf3c0636"
+          }
+        },
+        {
           "client_id": "553052880194-e0lve6dgjnbm6va98h298ndgo8qle52e.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
