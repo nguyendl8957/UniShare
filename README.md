@@ -1,206 +1,487 @@
-# UniShare – Điểm tựa học thuật cho sinh viên
+# UniShare
 
-## 1. Chọn đề tài và bối cảnh hình thành ý tưởng
+**Nền tảng chia sẻ và mua bán tài liệu học tập dành cho sinh viên.**
 
-### Tên đề tài
+*Chia sẻ tri thức — Cùng nhau tiến bộ.*
 
-**UniShare – Điểm tựa học thuật cho sinh viên**
+![Version](https://img.shields.io/badge/Version-1.0.0-2E7D32)
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)
+![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28)
+![SePay](https://img.shields.io/badge/Payment-SePay-0863CE)
+![Gemini](https://img.shields.io/badge/AI-Google_Gemini-4285F4)
 
-### Lý do chọn đề tài
+UniShare là ứng dụng Android được phát triển nhằm hỗ trợ sinh viên tìm kiếm, chia sẻ, mua bán và khai thác tài liệu học tập trên một nền tảng tập trung.
 
-Trong quá trình học đại học, sinh viên thường xuyên phải tìm nhiều loại tài liệu như giáo trình, slide, đề cương, tài liệu tham khảo, bài tập mẫu hoặc các tài liệu hỗ trợ học tập. Tuy nhiên, những tài liệu này thường nằm ở nhiều nơi khác nhau như các nhóm Facebook, Google Drive, bạn bè chia sẻ hoặc các trang web khác nên đôi khi khá khó tìm được tài liệu phù hợp.
+Ứng dụng kết hợp hệ thống quản lý tài liệu PDF, thanh toán chuyển khoản thực tế, xác nhận giao dịch tự động và trợ lý AI hỗ trợ học tập. Người dùng có thể linh hoạt chuyển đổi giữa vai trò người mua (Buyer) và người bán (Seller) trong cùng một tài khoản.
 
-Bên cạnh đó, có những sinh viên tự tổng hợp hoặc làm ra những bộ tài liệu khá đầy đủ và có chất lượng, nhưng thường chỉ chia sẻ trong phạm vi bạn bè hoặc nhóm lớp. Nhóm nhận thấy những tài liệu này có thể được chia sẻ đến nhiều sinh viên khác nếu có một nền tảng phù hợp.
+Dự án được thực hiện trong khuôn khổ môn **Lập trình thiết bị di động** tại **Trường Đại học Giao thông vận tải TP. Hồ Chí Minh (UTH)**.
 
-Từ thực tế đó, nhóm nảy ra ý tưởng xây dựng một ứng dụng giống như một **“chợ tài liệu học tập”**, nơi những người có tài liệu có thể đăng bán và những người đang cần tài liệu có thể tìm kiếm, xem trước và mua ngay trên ứng dụng.
+## Download
 
-Nhóm lựa chọn đề tài **UniShare** với mong muốn tạo ra một nơi tập trung để sinh viên có thể trao đổi tài liệu thuận tiện hơn, đồng thời giúp những người tự biên soạn tài liệu có cơ hội chia sẻ công sức của mình và kiếm thêm thu nhập.
+**[Download APK](https://github.com/nguyendl8957/UniShare/releases/download/v1.0.0/UniShare-v1.0.0.apk)** · **[GitHub Releases](https://github.com/nguyendl8957/UniShare/releases)** · **[Google Drive](https://drive.google.com/file/d/1Rkh_4lT_J-LUemBsr65nz8YbxpcdcKbL/view?usp=sharing)**
 
-Đây cũng là một đề tài phù hợp để nhóm vận dụng những kiến thức đã học trong môn **Lập trình thiết bị di động**, từ thiết kế giao diện, quản lý tài khoản, xử lý dữ liệu đến xây dựng các chức năng mua bán và quản lý tài liệu.
+<table>
+<tr>
+<td align="center" width="240">
+<img src="docs/assets/qr-unishare-download.png" width="190" alt="UniShare APK Download QR">
+<br>
+<strong>Quét mã QR để tải ứng dụng</strong>
+</td>
+<td>
+
+<strong>Thông tin phiên bản</strong>
+
+<br><br>
+
+- Phiên bản phát hành: v1.0.0
+- Nền tảng: Android
+- Yêu cầu: Android 8.0 trở lên
+- Định dạng: Signed APK
+- Kết nối Internet để sử dụng dịch vụ trực tuyến
+
+</td>
+</tr>
+</table>
+
+### Hướng dẫn cài đặt
+
+1. Tải file `UniShare-v1.0.0.apk` từ GitHub Releases hoặc Google Drive.
+2. Mở file APK trên thiết bị Android.
+3. Cho phép cài đặt ứng dụng từ nguồn bên ngoài Google Play nếu thiết bị yêu cầu.
+4. Hoàn tất cài đặt và mở UniShare.
+5. Đăng ký tài khoản hoặc đăng nhập để sử dụng các chức năng của ứng dụng.
+
+> **Lưu ý:** UniShare hiện chỉ hỗ trợ thiết bị Android. File APK không thể cài đặt trực tiếp trên iPhone hoặc iPad.
+
+> **Cảnh báo thanh toán:** UniShare là sản phẩm đồ án có tích hợp giao dịch tiền thật trong phạm vi thử nghiệm. Người dùng không nên thực hiện giao dịch ngoài phạm vi thử nghiệm đã được nhóm phát triển thống nhất.
+
+## App Preview
+
+Các ảnh dưới đây được ghi nhận từ ứng dụng chạy trên thiết bị Android thực tế.
+
+### Authentication & Discovery
+
+| Đăng nhập | Trang chủ Buyer | Khám phá | Chi tiết tài liệu |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/assets/01-auth-login.png" width="200"> | <img src="docs/assets/02-buyer-home.png" width="200"> | <img src="docs/assets/03-buyer-explore.png" width="200"> | <img src="docs/assets/04-document-detail.png" width="200"> |
+
+### Preview, Payment & Library
+
+| Xem trước | Thanh toán VietQR | Thanh toán thành công | Tài liệu đã mua |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/assets/05-document-preview.png" width="200"> | <img src="docs/assets/06-payment-vietqr.png" width="200"> | <img src="docs/assets/07-payment-success.png" width="200"> | <img src="docs/assets/08-purchased-library.png" width="200"> |
+
+### Reading, AI & Profile
+
+| PDF Reader | Gemini AI | Hồ sơ Buyer | Chỉnh sửa hồ sơ |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/assets/09-pdf-reader.png" width="200"> | <img src="docs/assets/10-gemini-ai-chat.png" width="200"> | <img src="docs/assets/11-buyer-profile.png" width="200"> | <img src="docs/assets/12-edit-profile.png" width="200"> |
+
+### Seller Experience
+
+| Hồ sơ Seller | Dashboard | Khám phá | Quản lý tài liệu |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/assets/13-seller-profile.png" width="200"> | <img src="docs/assets/14-seller-dashboard.png" width="200"> | <img src="docs/assets/15-seller-explore.png" width="200"> | <img src="docs/assets/16-seller-documents.png" width="200"> |
+
+### Revenue & Document Publishing
+
+| Doanh thu | Chọn ảnh preview | Upload PDF | Thông tin tài liệu |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/assets/17-seller-revenue.png" width="200"> | <img src="docs/assets/18-upload-preview.png" width="200"> | <img src="docs/assets/19-upload-pdf.png" width="200"> | <img src="docs/assets/20-upload-information.png" width="200"> |
+
+## Features
+
+### Guest
+
+- Khám phá danh sách tài liệu công khai.
+- Tìm kiếm và lọc tài liệu theo danh mục.
+- Xem thông tin chi tiết và ảnh preview.
+- Đăng ký hoặc đăng nhập khi cần thực hiện giao dịch.
+
+### Buyer
+
+- Đăng ký và đăng nhập bằng Email hoặc Google.
+- Tìm kiếm tài liệu theo tên, môn học và danh mục.
+- Xem thông tin tài liệu và người bán.
+- Xem trước nội dung trước khi mua.
+- Thanh toán bằng chuyển khoản ngân hàng qua VietQR.
+- Theo dõi trạng thái thanh toán.
+- Tự động nhận quyền đọc tài liệu sau khi giao dịch thành công.
+- Quản lý thư viện tài liệu đã mua.
+- Đọc PDF trực tiếp trong ứng dụng.
+- Xem lịch sử giao dịch.
+- Sử dụng trợ lý AI để hỏi đáp nội dung tài liệu.
+
+### Seller
+
+- Chuyển đổi từ Buyer sang Seller trong cùng tài khoản.
+- Theo dõi tổng quan hoạt động trên Seller Dashboard.
+- Đăng bán tài liệu thông qua quy trình ba bước.
+- Tải ảnh preview và file PDF từ thiết bị.
+- Thiết lập tên, danh mục, môn học, trường, giá bán và mô tả.
+- Chỉnh sửa thông tin tài liệu.
+- Ẩn, mở bán lại hoặc lưu trữ tài liệu.
+- Theo dõi đơn hàng và doanh thu được ghi nhận.
+- Quản lý hồ sơ người bán.
+
+### User Profile
+
+- Chỉnh sửa thông tin cá nhân.
+- Thay đổi ảnh đại diện từ thiết bị.
+- Quản lý thông tin trường và khoa.
+- Xem hồ sơ công khai.
+- Chuyển đổi giữa Buyer và Seller.
+- Xác nhận trước khi đăng xuất.
+
+### Role-based Experience
+
+UniShare sử dụng hai giao diện nhận diện riêng biệt:
+
+| Buyer | Seller |
+| :--- | :--- |
+| Màu chủ đạo xanh lá | Màu chủ đạo xanh dương |
+| Tập trung khám phá và mua tài liệu | Tập trung đăng bán và quản lý |
+| Thư viện tài liệu đã mua | Quản lý tài liệu và doanh thu |
+| Trợ lý AI hỗ trợ học tập | Dashboard theo dõi hoạt động |
+
+Người dùng không cần tạo hai tài khoản riêng để sử dụng hai vai trò.
+
+## Payment System
+
+UniShare tích hợp **SePay và VietQR** để thực hiện thanh toán chuyển khoản ngân hàng và xác nhận giao dịch tự động.
+
+### Quy trình thanh toán
+
+```mermaid
+flowchart TD
+    A[Buyer chọn tài liệu] --> B[Backend tạo đơn hàng]
+    B --> C[Ứng dụng hiển thị VietQR]
+    C --> D[Buyer chuyển khoản ngân hàng]
+    D --> E[SePay nhận thông tin giao dịch]
+    E --> F[Webhook gửi dữ liệu đến Backend]
+    F --> G[Kiểm tra mã và số tiền]
+    G --> H{Giao dịch hợp lệ?}
+    H -->|Có| I[Cập nhật đơn hàng PAID]
+    I --> J[Cấp quyền đọc tài liệu]
+    J --> K[Hiển thị trong thư viện Đã mua]
+    K --> L[Buyer mở PDF]
+    H -->|Không| M[Không cấp quyền đọc]
+```
+
+Mã VietQR được tạo theo từng đơn hàng với thông tin tài khoản nhận tiền, số tiền và nội dung chuyển khoản tương ứng.
+
+Backend chịu trách nhiệm xác minh giao dịch và cập nhật trạng thái đơn hàng. Ứng dụng Android không được tự xác nhận thanh toán thành công.
+
+Hệ thống xử lý các trường hợp webhook trùng lặp, mã thanh toán không hợp lệ, số tiền không khớp và đơn hàng hết hạn.
+
+## AI Study Assistant
+
+UniShare tích hợp Google Gemini API để hỗ trợ sinh viên khai thác nội dung tài liệu đã mua.
+
+Các chức năng chính:
+
+- Tóm tắt nội dung tài liệu.
+- Giải thích kiến thức và thuật ngữ.
+- Đưa ra ví dụ minh họa.
+- Trả lời câu hỏi liên quan đến nội dung PDF.
+- Cung cấp trích dẫn theo số trang.
+- Điều hướng từ trích dẫn về trang PDF tương ứng.
+
+Yêu cầu AI được gửi thông qua backend thay vì gọi Gemini API trực tiếp từ ứng dụng Android.
+
+Backend kiểm tra quyền truy cập tài liệu trước khi xử lý yêu cầu và sử dụng API key được quản lý phía máy chủ.
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    U[Guest / Buyer / Seller] --> A[Android Application]
+
+    A --> UI[Jetpack Compose UI]
+    UI --> VM[ViewModel]
+    VM --> R[Repository]
+
+    R --> FA[Firebase Authentication]
+    R --> FS[Cloud Firestore]
+    R --> CS[Cloud Storage]
+    R --> API[Firebase Cloud Functions]
+
+    API --> FS
+    API --> CS
+    API --> AI[Google Gemini API]
+
+    BANK[Bank Transfer] --> SP[SePay]
+    SP -->|Webhook| API
+
+    SM[Secret Manager] --> API
+```
+
+### Android Application
+
+Ứng dụng được phát triển bằng Kotlin và Jetpack Compose, sử dụng ViewModel, Repository và tổ chức mã nguồn theo từng nhóm chức năng.
+
+### Backend
+
+Backend được phát triển bằng TypeScript trên Node.js và triển khai thông qua Firebase Cloud Functions Gen 2.
+
+Backend đảm nhiệm:
+
+- Xác thực và kiểm tra quyền truy cập.
+- Quản lý nghiệp vụ tài liệu.
+- Tạo và xử lý đơn hàng.
+- Tiếp nhận webhook thanh toán.
+- Cấp quyền đọc PDF.
+- Tổng hợp doanh thu.
+- Trung gian xử lý yêu cầu Gemini AI.
+
+### Cloud Infrastructure
+
+Firebase được sử dụng để quản lý tài khoản, dữ liệu, file tài liệu và các dịch vụ backend của ứng dụng.
+
+## Tech Stack
+
+| Thành phần | Công nghệ |
+| --- | --- |
+| Programming Language | Kotlin |
+| Android UI | Jetpack Compose, Material 3 |
+| Architecture | MVVM, Repository Pattern |
+| Navigation | Navigation Compose |
+| Asynchronous Processing | Kotlin Coroutines, Flow |
+| Authentication | Firebase Authentication, Google Sign-In |
+| Database | Cloud Firestore |
+| File Storage | Firebase Cloud Storage |
+| Backend | TypeScript, Node.js 22 |
+| Cloud Runtime | Firebase Cloud Functions Gen 2 |
+| Payment | SePay, VietQR |
+| Artificial Intelligence | Google Gemini API |
+| PDF Rendering | Android PDF Renderer |
+| Secret Management | Google Cloud Secret Manager |
+| Design | Figma |
+| IDE | Android Studio |
+| Version Control | Git, GitHub |
+| Testing | Android Unit Test, Instrumentation Test, Firebase Emulator Suite |
+
+## Project Structure
+
+Cấu trúc thư mục chính của dự án:
+
+```text
+UniShare/
+├── android/
+│   └── app/
+│       └── src/
+│           ├── main/
+│           │   └── java/vn/unishare/
+│           │       ├── core/
+│           │       ├── data/
+│           │       ├── domain/
+│           │       └── feature/
+│           │           ├── auth/
+│           │           ├── explore/
+│           │           ├── library/
+│           │           ├── payment/
+│           │           ├── profile/
+│           │           ├── seller/
+│           │           └── ai/
+│           ├── test/
+│           └── androidTest/
+├── backend/
+│   ├── src/
+│   └── tests/
+├── firebase/
+│   ├── firestore.rules
+│   ├── firestore.indexes.json
+│   ├── storage.rules
+│   └── tests/
+├── docs/
+│   └── assets/
+├── firebase.json
+└── README.md
+```
+
+## Security & Access Control
+
+UniShare áp dụng các cơ chế bảo mật và phân quyền phù hợp với phạm vi đồ án.
+
+| Cơ chế | Mục đích |
+| --- | --- |
+| Firebase Authentication | Xác thực tài khoản người dùng |
+| Firestore Security Rules | Kiểm soát quyền truy cập dữ liệu |
+| Storage Security Rules | Bảo vệ file và quyền lưu trữ |
+| Backend Authorization | Kiểm tra quyền thực hiện nghiệp vụ |
+| Document Entitlement | Kiểm soát quyền đọc tài liệu đã mua |
+| Webhook Authentication | Xác thực thông báo giao dịch |
+| Payment Idempotency | Hạn chế xử lý trùng giao dịch |
+| Secret Manager | Quản lý thông tin bí mật phía máy chủ |
+| APK Signing | Xác thực nguồn gốc bản phát hành |
+
+Các tài liệu đã mua được đọc thông qua trình đọc PDF tích hợp thay vì cung cấp đường dẫn tải file công khai.
+
+Hệ thống hướng đến hạn chế truy cập và chia sẻ tài liệu trái phép, nhưng không cam kết bảo vệ bản quyền tuyệt đối.
+
+## Build From Source
+
+### Requirements
+
+- Android Studio.
+- Android SDK phù hợp với cấu hình Gradle của dự án.
+- JDK tương thích với Android Gradle Plugin.
+- Node.js 22 và npm.
+- Firebase CLI nếu cần làm việc với backend và Firebase.
+
+### Clone Repository
+
+```bash
+git clone https://github.com/nguyendl8957/UniShare.git
+cd UniShare
+```
+
+### Android
+
+1. Mở thư mục `android/` bằng Android Studio.
+2. Đồng bộ Gradle.
+3. Chọn thiết bị Android hoặc Emulator.
+4. Chạy ứng dụng với build variant `debug`.
+
+Có thể sử dụng Gradle Wrapper trên Windows:
+
+```powershell
+cd android
+.\gradlew.bat :app:assembleDebug
+.\gradlew.bat :app:testDebugUnitTest
+.\gradlew.bat :app:lintDebug
+```
+
+### Backend
+
+Từ thư mục gốc của repository:
+
+```bash
+npm --prefix backend ci
+npm --prefix backend run build
+```
+
+Việc triển khai backend độc lập yêu cầu cấu hình Firebase Project, quyền truy cập cloud, biến môi trường và các secret tương ứng.
+
+Repository không cung cấp private key, mật khẩu keystore hoặc thông tin bí mật dùng để vận hành các dịch vụ của nhóm.
+
+## Testing & Release
+
+Dự án đã trải qua các giai đoạn kiểm thử:
+
+- Android Unit Testing.
+- Android Instrumentation Testing.
+- Android Lint.
+- Backend Unit và Integration Testing.
+- Firebase Security Rules Testing.
+- Firebase Emulator Testing.
+- Kiểm thử thanh toán và xử lý webhook.
+- Kiểm thử phân quyền đọc PDF.
+- Kiểm thử đăng bán và quản lý tài liệu.
+- Kiểm thử Gemini AI.
+- Kiểm thử giao diện và điều hướng Buyer/Seller.
+- Nghiệm thu trên thiết bị Android thực tế.
+
+Phiên bản v1.0.0 được đóng gói dưới dạng Signed Release APK và phân phối thông qua GitHub Releases và Google Drive.
+
+Thông tin kiểm thử kỹ thuật được ghi nhận tại [Release Readiness](docs/RELEASE_READINESS.md).
+
+## Known Limitations
+
+UniShare v1.0.0 đã hoàn thiện các luồng nghiệp vụ chính trong phạm vi đồ án. Tuy nhiên, ứng dụng vẫn còn những giới hạn sau.
+
+### Payment & Settlement
+
+- Hệ thống hiện sử dụng một tài khoản ngân hàng thử nghiệm do thành viên nhóm quản lý để tiếp nhận tiền chuyển khoản từ Buyer.
+- Chưa hỗ trợ cấu hình tài khoản nhận tiền riêng cho từng Seller.
+- Chưa triển khai cơ chế tự động chi trả, rút tiền hoặc đối soát tài chính giữa nền tảng và Seller.
+- Doanh thu Seller là số liệu được ghi nhận từ các đơn hàng đã thanh toán thành công, không phải số dư thực tế có thể rút.
+
+### Document Management & Copyright
+
+- Chưa có hệ thống kiểm duyệt nội dung hoàn chỉnh.
+- Chưa tự động phát hiện tài liệu trùng lặp hoặc vi phạm bản quyền.
+- Chưa xác minh quyền sở hữu tài liệu của người đăng một cách tự động.
+- Chưa triển khai hệ thống chống sao chép tài liệu ở mức DRM chuyên dụng.
+- Dung lượng PDF đăng bán hiện được giới hạn tối đa 25 MiB.
+
+### Ratings & Community
+
+- Chưa triển khai chức năng đánh giá và xếp hạng Seller.
+- Chưa có hệ thống nhận xét và đánh giá tài liệu hoàn chỉnh.
+- Chưa hoàn thiện quy trình báo cáo vi phạm, giải quyết tranh chấp và kiểm duyệt cộng đồng.
+
+### Artificial Intelligence
+
+- Khả năng xử lý tài liệu phụ thuộc vào giới hạn dung lượng, số trang và cấu hình backend.
+- Tốc độ phản hồi phụ thuộc vào kết nối Internet và dịch vụ Gemini API.
+- Gemini có thể tạo câu trả lời chưa chính xác hoặc chưa đầy đủ.
+- Người dùng cần đối chiếu câu trả lời AI với nội dung tài liệu gốc.
+
+### Performance & Scalability
+
+- Catalog và một số truy vấn dữ liệu chưa được tối ưu toàn diện cho quy mô người dùng lớn.
+- Chưa thực hiện kiểm thử tải ở quy mô nền tảng thương mại.
+- Khả năng vận hành phụ thuộc vào quota, tài nguyên cloud và chi phí dịch vụ.
+
+### Platform & Distribution
+
+- Hiện chỉ hỗ trợ Android.
+- Chưa phát hành trên Google Play.
+- Chưa có phiên bản iOS hoặc Web.
+- Các chức năng trực tuyến yêu cầu kết nối Internet.
+
+## Future Improvements
+
+Các hướng phát triển tiếp theo của UniShare:
+
+- Tích hợp thanh toán và chi trả riêng cho từng Seller.
+- Xây dựng hệ thống đánh giá và xếp hạng người bán.
+- Hoàn thiện chức năng báo cáo tài liệu và xử lý vi phạm.
+- Phát triển hệ thống kiểm duyệt nội dung.
+- Phát hiện tài liệu trùng lặp và vi phạm bản quyền.
+- Hạn chế gian lận giao dịch và gian lận học thuật.
+- Tối ưu phân trang, truy vấn và tải dữ liệu.
+- Cải thiện khả năng bảo vệ tài liệu số.
+- Nâng cao khả năng xử lý PDF và chất lượng trả lời của AI.
+- Hoàn thiện khả năng vận hành ở quy mô lớn.
+- Phát hành ứng dụng trên các nền tảng phân phối chính thức.
+
+## Development Team
+
+UniShare được phát triển bởi nhóm ba sinh viên trong khuôn khổ môn Lập trình thiết bị di động.
+
+Các nhóm công việc chính:
+
+- Android Core, Firebase, Backend và Cloud Infrastructure.
+- Payment, Transaction Management và Seller Revenue.
+- UI/UX, Jetpack Compose, User Flow và AI Chat Interface.
+
+Lịch sử phát triển, phân công và đóng góp được ghi nhận thông qua:
+
+- [Contributors](https://github.com/nguyendl8957/UniShare/graphs/contributors)
+- [Commit History](https://github.com/nguyendl8957/UniShare/commits/main)
+- [Pull Requests](https://github.com/nguyendl8957/UniShare/pulls?q=is%3Apr)
+- [Issues](https://github.com/nguyendl8957/UniShare/issues?q=is%3Aissue)
+- [Releases](https://github.com/nguyendl8957/UniShare/releases)
+
+## Acknowledgements
+
+- Trường Đại học Giao thông vận tải TP. Hồ Chí Minh (UTH).
+- Giảng viên hướng dẫn môn Lập trình thiết bị di động.
+- Android Developers.
+- Firebase và Google Cloud.
+- SePay.
+- Google Gemini.
+- Cộng đồng phát triển phần mềm mã nguồn mở.
 
 ---
 
-## 2. Lên ý tưởng
-
-### 2.1. Cách UniShare hoạt động
-
-UniShare được xây dựng theo hướng giống một marketplace, trong đó người dùng có thể sử dụng ứng dụng với các vai trò khác nhau:
-
-* **Guest:** Người chưa đăng nhập.
-* **Buyer:** Người mua và sử dụng tài liệu.
-* **Seller:** Người đăng bán tài liệu.
-
-Nhóm lựa chọn cách hoạt động **Guest-first**, tức là khi mở ứng dụng, người dùng không cần đăng nhập ngay mà có thể vào thẳng trang chủ để khám phá tài liệu.
-
-Guest có thể:
-
-* Xem danh sách tài liệu.
-* Tìm kiếm và lọc tài liệu.
-* Xem thông tin chi tiết.
-* Xem hình ảnh preview của tài liệu.
-* Xem hồ sơ công khai của người bán.
-
-Khi người dùng muốn thực hiện những chức năng cần tài khoản như mua tài liệu, xem tài liệu đã mua hoặc chuyển sang chế độ người bán thì lúc đó ứng dụng mới yêu cầu đăng nhập hoặc đăng ký.
-
-Sau khi đăng nhập xong, ứng dụng sẽ đưa người dùng quay lại đúng chỗ họ đang thực hiện. Ví dụ, người dùng đang ở trang chi tiết tài liệu và bấm **“Mua ngay”**, hệ thống yêu cầu đăng nhập. Sau khi đăng nhập thành công thì người dùng được quay lại trang đó để tiếp tục mua.
-
-Nhóm chọn cách này vì nếu bắt người dùng đăng nhập ngay khi mới mở ứng dụng thì có thể làm họ cảm thấy bất tiện và rời khỏi ứng dụng trước khi biết UniShare có gì.
-
-### 2.2. Đối với người mua
-
-Người mua có thể tìm tài liệu dựa trên môn học, danh mục hoặc từ khóa.
-
-Quy trình cơ bản dự kiến sẽ là:
-
-**Khám phá → Tìm kiếm → Xem chi tiết → Xem preview → Mua → Thanh toán → Đọc tài liệu**
-
-Sau khi mua, tài liệu sẽ được lưu trong khu vực tài liệu đã mua. Người dùng có thể mở tài liệu bằng trình đọc PDF của ứng dụng.
-
-Nhóm cũng dự định phát triển thêm chức năng **Chat AI với tài liệu**, giúp người mua có thể hỏi những câu hỏi liên quan đến tài liệu đã mua và hỗ trợ việc học.
-
-### 2.3. Đối với người bán
-
-Người bán có thể đăng những tài liệu do mình tự tạo ra hoặc những tài liệu mà mình có quyền chia sẻ.
-
-Quy trình cơ bản:
-
-**Đăng tài liệu → Nhập thông tin → Upload PDF → Đăng bán → Quản lý tài liệu → Theo dõi doanh thu**
-
-Người bán có thể xem lại những tài liệu mình đã đăng, theo dõi doanh thu và xây dựng hồ sơ cá nhân thông qua đánh giá, huy hiệu và các thông tin khác.
-
-Nhóm mong muốn tạo ra lợi ích cho cả hai bên:
-
-* **Người mua:** Dễ tìm tài liệu hơn và có thêm nhiều lựa chọn.
-* **Người bán:** Có thể chia sẻ tài liệu do mình tạo ra và có thêm một nguồn thu nhập.
-* **UniShare:** Tạo ra một nơi tập trung để sinh viên trao đổi tài liệu thay vì phải tìm kiếm ở nhiều nơi khác nhau.
-
----
-
-## 3. Nghiên cứu và phân tích
-
-Trong quá trình tìm hiểu về ý tưởng, nhóm nhận thấy rằng việc làm một ứng dụng mua bán tài liệu không chỉ đơn giản là tạo giao diện, đăng file và thanh toán.
-
-Có một số vấn đề mà nhóm nghĩ rằng sẽ khá khó giải quyết nếu UniShare được triển khai thực tế.
-
-### 3.1. Vấn đề bản quyền
-
-Đây là một trong những vấn đề nhóm quan tâm nhiều nhất.
-
-Tài liệu được đăng lên UniShare có thể chứa giáo trình, hình ảnh, bài viết, slide hoặc nội dung được lấy từ những nguồn khác. Nếu người dùng lấy tài liệu của người khác rồi đăng bán thì có thể xảy ra vấn đề về bản quyền.
-
-Một số trường hợp có thể xảy ra:
-
-* Người dùng đăng bán giáo trình hoặc tài liệu có bản quyền.
-* Lấy tài liệu của người khác rồi đăng bán lại.
-* Lấy nội dung trên Internet nhưng không ghi nguồn.
-* Chỉnh sửa một phần tài liệu rồi cho rằng đó là tài liệu của mình.
-
-Nếu không có cách kiểm soát thì UniShare có thể trở thành nơi chia sẻ lại những tài liệu mà người đăng không thực sự có quyền sử dụng.
-
-**Hướng xử lý nhóm đang nghĩ đến:** Người bán cần xác nhận rằng mình có quyền đăng tài liệu. Ngoài ra có thể thêm chức năng báo cáo tài liệu vi phạm và có cách xử lý hoặc gỡ tài liệu khi có khiếu nại.
-
-Tuy nhiên, đây vẫn là một vấn đề khá khó vì nhóm cần tìm hiểu thêm về cách xác định tài liệu nào thực sự vi phạm bản quyền.
-
-### 3.2. Vấn đề chất lượng tài liệu
-
-Một vấn đề khác là không phải tài liệu nào được đăng lên cũng có chất lượng tốt.
-
-Người mua có thể gặp những trường hợp như:
-
-* Nội dung tài liệu bị sai hoặc thiếu.
-* Tài liệu không giống với phần mô tả.
-* File bị mờ hoặc khó đọc.
-* Tài liệu đã quá cũ.
-* Preview nhìn khá tốt nhưng nội dung bên trong lại không như mong đợi.
-
-Nếu những trường hợp này xảy ra nhiều thì người dùng có thể mất niềm tin vào UniShare.
-
-Nhóm dự kiến có thể giải quyết một phần bằng cách cho phép người mua:
-
-* Xem preview trước khi mua.
-* Đánh giá tài liệu.
-* Đánh giá người bán.
-* Viết nhận xét.
-* Báo cáo tài liệu có vấn đề.
-
-Ngoài ra, hệ thống có thể xây dựng thêm cơ chế kiểm duyệt tài liệu. Tuy nhiên, việc kiểm tra chất lượng của tất cả tài liệu cũng là một vấn đề mà nhóm cần nghiên cứu thêm.
-
-### 3.3. Vấn đề gian lận học thuật và ăn cắp chất xám
-
-Đây là vấn đề mà nhóm cho rằng khá đặc biệt đối với UniShare vì ứng dụng liên quan trực tiếp đến tài liệu học tập.
-
-Ví dụ, một sinh viên có thể mua một bài báo cáo hoặc một đồ án trên UniShare rồi sử dụng gần như nguyên bản để nộp cho giảng viên.
-
-Một trường hợp khác có thể xảy ra là **hai nhóm sinh viên cùng mua một tài liệu hoặc một bài làm rồi sử dụng nó để nộp cho cùng một môn học**. Khi đó, mặc dù hai nhóm đã mua tài liệu nhưng việc sử dụng nguyên bài để nộp vẫn có thể bị xem là sao chép hoặc gian lận học thuật.
-
-Ngoài ra, cũng có trường hợp một người lấy bài làm của sinh viên khác rồi đăng lên UniShare và nhận đó là sản phẩm của mình.
-
-Điều này khiến nhóm phải suy nghĩ về ranh giới giữa:
-
-**“cung cấp tài liệu để tham khảo”**
-
-và
-
-**“cung cấp bài làm để người khác sao chép”.**
-
-Hướng nhóm đang nghĩ đến là UniShare cần nói rõ mục đích của tài liệu là hỗ trợ học tập và tham khảo. Đối với những loại tài liệu có khả năng được sử dụng trực tiếp để nộp như bài tập hoàn chỉnh, báo cáo hoặc đồ án, nhóm có thể cân nhắc việc hạn chế đăng bán hoặc có cảnh báo rõ ràng.
-
-Đây có lẽ sẽ là một trong những vấn đề khó nhất của dự án vì rất khó để hệ thống tự động xác định người mua đang sử dụng tài liệu để học hay để gian lận.
-
-### 3.4. Vấn đề gian lận trong giao dịch
-
-Vì UniShare có hoạt động mua bán nên nhóm cũng nghĩ đến một số trường hợp gian lận có thể xảy ra:
-
-* Người bán đăng tài liệu không đúng với mô tả.
-* Một người tạo nhiều tài khoản để tự đánh giá tài liệu của mình.
-* Người bán lấy tài liệu của người khác rồi đăng lại.
-* Một tài liệu được đăng nhiều lần bởi nhiều tài khoản khác nhau.
-
-Vì vậy, ngoài việc làm chức năng mua bán, nhóm cũng cần quan tâm đến việc quản lý tài khoản, đánh giá, báo cáo và xử lý những trường hợp vi phạm.
-
-### 3.5. Vấn đề bảo mật tài liệu
-
-Sau khi mua tài liệu, người dùng có thể dễ dàng chia sẻ file cho người khác nếu hệ thống chỉ cho phép tải PDF thông thường.
-
-Điều này có thể gây ảnh hưởng đến người bán vì một tài liệu chỉ cần được mua một lần nhưng có thể bị chia sẻ cho nhiều người khác.
-
-Vì vậy, nhóm dự định sử dụng **trình đọc PDF bên trong ứng dụng** để kiểm soát quyền truy cập tốt hơn thay vì chỉ đưa cho người dùng một đường link tải file trực tiếp.
-
-Một số vấn đề nhóm cần tìm hiểu thêm là:
-
-* Làm sao hạn chế việc chia sẻ tài liệu.
-* Làm sao bảo vệ file trên hệ thống.
-* Người nào được phép xem tài liệu.
-* Làm sao để Guest, Buyer và Seller có quyền truy cập khác nhau.
-
----
-
-## 4. Định hướng phát triển
-
-Trong giai đoạn đầu, nhóm sẽ tập trung làm những chức năng chính trước, bao gồm:
-
-1. Khám phá và tìm kiếm tài liệu.
-2. Xem chi tiết và preview tài liệu.
-3. Đăng ký/đăng nhập khi cần tài khoản.
-4. Mua và thanh toán tài liệu.
-5. Đọc tài liệu sau khi mua.
-6. Quản lý hồ sơ cá nhân.
-7. Chuyển đổi giữa Buyer và Seller.
-8. Đăng bán và quản lý tài liệu.
-9. Quản lý doanh thu.
-10. Đánh giá và báo cáo tài liệu.
-11. Chat AI với tài liệu đã mua.
-
-Sau khi hoàn thành các chức năng cơ bản, nhóm sẽ tiếp tục nghiên cứu những vấn đề khó hơn như kiểm duyệt nội dung, phát hiện tài liệu trùng nhau, bảo vệ bản quyền và hạn chế gian lận học thuật.
-
----
-
-## 5. Kết luận
-
-Qua quá trình tìm hiểu ban đầu, nhóm nhận thấy UniShare có thể giải quyết một nhu cầu khá thực tế của sinh viên là **tìm kiếm và trao đổi tài liệu học tập ở một nơi tập trung hơn**.
-
-Điểm mà nhóm muốn hướng tới không chỉ là tạo một ứng dụng để **“mua bán file PDF”**, mà là xây dựng một nền tảng trong đó người mua có thể tìm được tài liệu phù hợp, người bán có thể chia sẻ những tài liệu do mình tạo ra và cả hai bên đều có trải nghiệm tương đối an toàn.
-
-Tuy nhiên, nhóm cũng nhận thấy UniShare vẫn còn nhiều vấn đề cần nghiên cứu thêm, đặc biệt là **bản quyền, chất lượng tài liệu, gian lận học thuật, gian lận trong giao dịch và bảo mật tài liệu**.
-
-Đây sẽ là những vấn đề nhóm tiếp tục tìm hiểu trong các giai đoạn tiếp theo của dự án.
+<p align="center">
+<strong>UniShare</strong><br>
+Chia sẻ tri thức — Cùng nhau tiến bộ.<br><br>
+Mobile Application Development Project · UTH · 2026
+</p>
